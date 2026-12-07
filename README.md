@@ -1,2 +1,2 @@
 # my-project
-my project compelet web devvelopment
+my project complete web development
